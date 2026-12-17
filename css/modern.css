@@ -1,0 +1,66 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f7f6; color: #18352e; font: 16px/1.5 "Segoe UI", Arial, sans-serif; }
+#container { width: 100%; max-width: none; background: transparent; }
+#header { width: 100%; height: auto; background: white; box-shadow: 0 1px 5px #12352612; }
+#header .headerBackground { width: min(1200px, 92%); height: auto; margin: auto; padding: 22px 0; background: none; display: flex; align-items: center; gap: 14px; }
+.brand-mark { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 15px; background: #087653; color: white; font-size: 30px; }
+.brand-name { color: #143e31; font-size: 19px; font-weight: 750; }
+.brand-subtitle { color: #71857d; font-size: 11px; letter-spacing: .14em; font-weight: 700; }
+.header-location { margin-left: auto; color: #536d62; text-align: right; font-size: 13px; }
+.header-location span { color: #0b8b65; }
+#navcontainer { width: 100%; background: #075c45; }
+#navlist { max-width: 1200px; margin: auto; padding: 0; display: flex; flex-wrap: wrap; list-style: none; }
+#navlist li { float: none; display: block; }
+#navlist li a { display: block; border: 0; padding: 15px 22px; color: #e5f6ef; background: transparent; font: 600 14px "Segoe UI", sans-serif; text-decoration: none; }
+#navlist li a:hover { background: #ffffff1c; color: white; }
+#mainContent { float: none; width: min(1200px, 92%); margin: 0 auto; padding: 36px 0 50px; }
+#post, .entry { width: 100%; background: transparent; border: 0; padding: 0; }
+.page-heading { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 24px; }
+.eyebrow { color: #168364; font-size: 12px; font-weight: 700; letter-spacing: .15em; }
+.page-heading h1 { color: #173d31; font-size: 32px; line-height: 1.2; margin: 7px 0; }
+.page-heading p { color: #6c8179; margin: 0; }
+.date-badge { padding: 10px 16px; border: 1px solid #dce9e2; background: white; border-radius: 10px; color: #426359; font-size: 14px; }
+.steps { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+.steps > div { display: flex; align-items: center; gap: 14px; padding: 17px 20px; background: white; border: 1px solid #e2ece7; border-radius: 14px; }
+.steps strong, .steps small { display: block; }
+.steps small { color: #758981; font-size: 13px; }
+.step-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; font-size: 24px; }
+.step-icon.in { color: #087c59; background: #e1f5ec; }.step-icon.out { color: #c07923; background: #fff1df; }
+.tbl_form { width: 100%; background: white; border: 1px solid #e2ece7; border-radius: 16px; overflow: hidden; }
+.tbl_form td { border: 0; padding: 12px; font-family: "Segoe UI", sans-serif; font-size: 15px; color: #35584c; }
+.tbl_form > tbody > tr > td { padding: 28px; vertical-align: middle; }
+.tbl_form > tbody > tr > td + td { background: #f9fbfa; }
+#my_camera { max-width: 100%; overflow: hidden; border-radius: 12px; background: #1f3431; }
+.tbl_form select, .tbl_form input.text7 { width: 100%; min-height: 46px; border: 1px solid #d5e3dc; border-radius: 9px; padding: 10px; background: white; color: #18352e; font: inherit; }
+.attendance-help { margin: 12px; padding: 14px; border-radius: 9px; background: #e9f6ef; color: #42705f; font-size: 13px; }
+.tbl_form .button { width: auto; height: auto; min-height: 44px; padding: 10px 18px; border: 0; border-radius: 9px; background: #087653; color: white; font: 600 14px "Segoe UI", sans-serif; cursor: pointer; }
+.tbl_form input[type=reset] { background: #e5eee9; color: #32594a; }
+#footer { width: 100%; height: auto; margin: 0; padding: 20px; background: transparent; border-top: 1px solid #dfeae4; text-align: center; }
+#legal { color: #82948c; font: 12px "Segoe UI", sans-serif; }
+@media (max-width: 700px) { .header-location { display: none; } .page-heading { align-items: flex-start; flex-direction: column; } .steps { grid-template-columns: 1fr; } .tbl_form > tbody > tr > td { display: block; width: 100%; padding: 20px; } #navlist li a { padding: 12px; } }
+
+.hospital-logo { width: 72px; height: 72px; flex: 0 0 72px; object-fit: contain; }
+#header .headerBackground, #mainContent { width: min(1400px, 94%); }
+#navcontainer { padding: 8px 16px; }
+#navcontainer #navlist { float: none; width: 100%; max-width: 1400px; margin: 0 auto; padding: 0; background: none; display: flex; justify-content: center; align-items: center; gap: 8px; }
+#navcontainer #navlist li { display: block; float: none; }
+#navcontainer #navlist li a { float: none; display: block; border: 0; border-radius: 9px; padding: 12px 24px; background: transparent; color: #e5f6ef; font: 600 16px/1.4 "Segoe UI", Arial, sans-serif; transition: background .2s, color .2s; }
+#navcontainer #navlist li a:hover { background: #ffffff20; color: white; }
+#navcontainer #navlist li a[aria-current="page"] { background: white; color: #075c45; box-shadow: 0 2px 6px #003e3026; }
+#navcontainer #navlist li a:focus-visible { outline: 3px solid #f5d756; outline-offset: 2px; }
+.attendance-form { table-layout: fixed; }
+.attendance-form > tbody > tr > td:first-child { width: 58%; padding: 24px; }
+.attendance-form > tbody > tr > td:last-child { width: 42%; padding: 24px; }
+#my_camera { width: 100% !important; height: auto !important; aspect-ratio: 4 / 3; margin: 0 auto; }
+#my_camera video, #my_camera canvas { display: block; width: 100% !important; height: 100% !important; object-fit: contain; }
+@media (max-width: 900px) {
+    .attendance-form, .attendance-form > tbody, .attendance-form > tbody > tr { display: block; width: 100%; }
+    .attendance-form > tbody > tr > td:first-child, .attendance-form > tbody > tr > td:last-child { display: block; width: 100%; padding: 20px; }
+    #my_camera { max-width: 720px; }
+}
+@media (max-width: 600px) {
+    .hospital-logo { width: 58px; height: 58px; flex-basis: 58px; }
+    .brand-name { font-size: 17px; }
+    #navcontainer #navlist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+    #navcontainer #navlist li a { padding: 11px 6px; font-size: 14px; text-align: center; }
+}
